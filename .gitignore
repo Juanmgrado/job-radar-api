@@ -24,4 +24,4 @@ Thumbs.db
 # Editor
 .vscode/*
 !.vscode/extensions.json
-.idea/
+.idea/*.tsbuildinfo
