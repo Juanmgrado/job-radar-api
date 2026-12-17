@@ -6,6 +6,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { databaseConfig } from './config/database.config';
 import { HealthModule } from './health/health.module';
 import { validateEnv } from './config/env.validations';
+import { EntitiesModule } from './entities/entities.module';
 
 @Module(
   {
@@ -15,6 +16,7 @@ import { validateEnv } from './config/env.validations';
         inject: [ConfigService],
         useFactory: databaseConfig,
       }),
+      EntitiesModule,
       HealthModule,
     ],
     controllers: [AppController],
